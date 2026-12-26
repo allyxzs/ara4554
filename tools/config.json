@@ -1,0 +1,33 @@
+{
+ "n": 4554,
+ "name": "Kids' Analog Games Curator",
+ "function": "kids' analog games curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#9bf6ff",
+ "layout": "bench",
+ "port": 45540,
+ "defaults": [
+  30.0,
+  7.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  22.5,
+  3.75,
+  19.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (kids' game sessions)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"42\" cy=\"42\" r=\"18\" fill=\"#9bf6ff\" opacity=\".5\"/><rect x=\"62\" y=\"24\" width=\"36\" height=\"36\" rx=\"8\" fill=\"none\" stroke=\"#9bf6ff\" stroke-width=\"6\"/><polygon points=\"42,72 66,108 18,108\" fill=\"none\" stroke=\"#9bf6ff\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M74 78 h28 M74 94 h20\" stroke=\"#9bf6ff\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
